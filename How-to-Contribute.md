@@ -1,5 +1,6 @@
 # 🤝 How to Contribute
 
+
 Thank you for your interest in contributing to **Codexa**!  
 We welcome developers, designers, testers, and tech enthusiasts to collaborate on our open-source projects.
 

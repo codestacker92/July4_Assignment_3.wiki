@@ -1,5 +1,6 @@
 # 📘 About Codexa
 
+
 **Codexa** is a modern technology company focused on crafting high-quality digital experiences through smart design and powerful code.
 
 Founded in 2025, Codexa was built on the belief that great software should be accessible, scalable, and user-friendly. We bring together talented developers, designers, and digital thinkers to build tools and platforms that solve real-world problems.

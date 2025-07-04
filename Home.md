@@ -1,5 +1,6 @@
 # 👋 Welcome to Codexa
 
+
 **Codexa** is a forward-thinking technology company specializing in **web development**, **software solutions**, and **digital innovation**. We help individuals, startups, and enterprises transform ideas into reality using modern tech stacks and clean, efficient code.
 
 ---
