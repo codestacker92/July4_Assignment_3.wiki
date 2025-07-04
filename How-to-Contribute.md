@@ -71,8 +71,3 @@ Thanks for helping improve Codexa — we appreciate your time and talent!
 
 
 ---
-
-Let me know if you also want:
-- A `CODE_OF_CONDUCT.md` file
-- A contributor badge or wall
-- GitHub Actions for auto-formatting/linting
