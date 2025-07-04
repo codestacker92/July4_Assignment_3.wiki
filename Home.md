@@ -28,7 +28,7 @@ Whether you're launching a startup or optimizing an existing product, **Codexa**
 
 📬 **Contact us:** [contact@codexa.dev](mailto:contact@codexa.dev)  
 🔗 **Visit our GitHub:** [github.com/codexa](https://github.com/codexa)  
-🌍 **Website:** Coming Soon...
+
 
 ---
 
